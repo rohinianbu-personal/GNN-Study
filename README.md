@@ -1,5 +1,5 @@
 # GNN-Study
-# Images as graphs
+# Images as graphs-centralized state pattern 
 To build this synchronized hover effect in vanilla JavaScript, you use a centralized state pattern (or event delegation with shared data-* attributes). Instead of having the three visuals talk to each other directly, they all listen to one central hoveredId variable.
 
 Here is the complete, working architecture and code you can use to connect an Image Pixel Grid, an Adjacency Matrix, and a Graph (SVG).
